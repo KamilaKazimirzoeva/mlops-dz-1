@@ -1,0 +1,11 @@
+data/
+.ipynb_checkpoints/
+secretkeys.py
+__pycache__/
+.venv/
+01_read_data (1).ipynb
+MLOps_Проект.pdf
+
+model.pkl
+anaconda_projects/
+.env
