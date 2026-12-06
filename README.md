@@ -11,6 +11,8 @@
 - compose.yaml - запуск контейнеров и volume для model.pkl
 - requirements.txt - зависимости Python
 
+Чтобы проверить локальную копию в 01_read_data.ipynb надо скачать listings.csv из S3 и положить в папку data/ под именем listings.csv.
+
 # Запуск
 Склонировать репо в папку mlops-project. Перед запуском задать переменные окружения AWS_ACCESS_KEY_ID и AWS_SECRET_ACCESS_KEY.
 
