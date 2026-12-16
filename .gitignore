@@ -9,3 +9,5 @@ MLOps_Проект.pdf
 model.pkl
 anaconda_projects/
 .env
+
+mlruns/
