@@ -31,3 +31,13 @@
         "property_type": "Entire rental unit",
         "room_type": "Entire home/apt"
       }'
+
+## проект часть 2
+
+сравнение 2 запусков в MLflow в 03_mlflow.ipynb
+Тесты:pip install -r requirements-test.txt
+python -m pytest -q
+Стримлит: pip install -r requirements-streamlit.txt
+streamlit run streamlit_app.py
+
+Можно загрузить 2 csv со столбцом prediction:базовую выборку и новую
